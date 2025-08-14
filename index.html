@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="eng">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Algoritmos de Ordenamiento</title>
+  </head>
+  <body>
+    <!-- Contenedor principal -->
+    <div id="contenedor">
+      <!-- Contenido central -->
+      <div id="central">
+        <!-- Título principal -->
+    <div class="project-card">
+  <h2>Proyecto: Visualización de Algoritmos de Ordenamiento</h2>
+  <p>
+    Este proyecto tiene como propósito demostrar y comparar diferentes algoritmos de ordenamiento como Bubble Sort, Quick Sort, Merge Sort, entre otros. Utiliza HTML, CSS y JavaScript puro para generar listas aleatorias de 1000 elementos y medir el rendimiento y uso de memoria (RAM) durante el ordenamiento. <br><br>
+    El estudiante desarrolló toda la lógica del backend en JavaScript, diseño visual en CSS y estructura en HTML. Además, implementó animaciones y efectos visuales para mejorar la experiencia del usuario.
+  </p>
+  <img src="Img.png" alt="Visualización de ordenamiento" class="project-img">
+    <p>
+    <a href="https://tuproyecto.github.io/ordenamiento/" target="_blank" class="project-link">
+      Ver proyecto en línea
+    </a>
+  </p>
+</div>
+    <!-- Contenedor de la lista de algoritmos -->
+    <div id="algorithmsContainer">
+      <ul id="algorithmsList">
+        <!-- Lista de algoritmos -->
+          <li>1 - Bubble Sort</li>
+          <li>2 - Selection Sort</li>
+          <li>3 - Insertion Sort</li>
+          <li>4 - Merge Sort</li>
+          <li>5 - Quick Sort</li>
+          <li>6 - Heap Sort</li>
+          <li>7 - Counting Sort</li>
+      </ul>
+  </div>
+    <!-- Formulario de ingreso de número -->
+    <form id="sortForm">
+      <label for="numero">Ingrese un número del 1 al 7:</label>
+      <input type="number" id="numero" name="numero" min="1" max="7" required>
+      <br><br>
+      <input type="button" id="btnCalcular" value="Calcular y Ordenar">
+    </form>
+    <!-- ///////////////////////////////////////////////////////////////////////////////////////-->
+
+      <!-- Sección de resultados -->
+    <div>
+      <h4>Resultado:</h4>
+      
+      <textarea id="resultado" rows="20" readonly></textarea>
+    </div>
+    <div id="lineaInferior"></div>
+    </div>
+    
+  
+    <!-- Inclusión del archivo JavaScript -->
+    <script src="TimeSort.js"></script>
+  </body>
+</html>

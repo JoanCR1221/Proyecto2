@@ -1,0 +1,291 @@
+body {
+    background: linear-gradient(to bottom, #000000, #0a7377);
+    color: rgb(141, 194, 176);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Tarjeta del proyecto */
+.project-card {
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    margin-bottom: 30px;
+    text-align: left;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.project-card h2 {
+    color: #ffffff;
+    font-family: 'Times New Roman', serif;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #d0e2e6;
+    line-height: 1.5;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.project-img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 6px;
+    margin: 20px 0;
+    display: block;
+}
+
+.project-link {
+    color: #00ffe5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.project-link:hover {
+    color: #ff6f61;
+}
+/*///////////////////////////////////////////////////////////////////////////*/
+h3 {
+    font-family: 'Times New Roman', Times, serif; 
+    color: #fcfcfc;
+    animation: slideIn 2s forwards; /*  animación slideIn  */
+    opacity: 0; /* Inicia completamente transparente */
+    margin-top: -20px;
+  }
+
+  /*///////////////////////////////////////////////////////////////////////////*/
+
+  h4 {
+    font-family: 'Times New Roman', Times, serif; 
+    color: #fcfcfc;
+  }
+
+  /*///////////////////////////////////////////////////////////////////////////*/
+
+  label{
+    font-family: 'Times New Roman', Times, serif; 
+    color: #f9fdff;
+  }
+
+  /*///////////////////////////////////////////////////////////////////////////*/
+
+  @keyframes slideIn {
+    from {
+      transform: translateX(-50px); /* Inicia desde arriba . Eje X o Y*/
+      opacity: 0; /* Inicia completamente transparente */
+    }
+    to {
+      transform: translateX(0); /* Llega a su posición original */
+      opacity: 1; /* Llega a su opacidad completa */
+    }
+  }
+
+  /*///////////////////////////////////////////////////////////////////////////*/
+
+  @keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+.animation-item {
+    opacity: 0;
+    animation: fadeInUp 0.5s forwards;
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    min-width: 100vw;
+    min-height: 100vh;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#central {
+    max-width: 600px;
+    width: 100%;
+    padding: 20px; /* Espaciado interno */
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+.titulo {
+    font-size: 250%;
+    color:#bbe1fa;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#btnCalcular {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 10px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: background-color 0.3s ease;
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#btnCalcular:hover {
+    background-color: #ee0f0f;
+  }
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+  #algorithmsContainer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#algorithmsList {
+    list-style-type: none;
+    padding: 0;
+    column-count: 3; /* Divide la lista en dos columnas */
+    column-gap: 25px; /* Espacio entre las columnas */
+    margin: 0 ;
+    font-size: smaller; 
+    display: inline-block; 
+    text-align: left
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#algorithmsList li {
+  font-size: 14px;
+    margin: 5px 0;
+    color: #a2e1f5;
+    font-family: 'Times New Roman', Times, serif;
+  
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#sumatoria {
+  width: 100%;
+  padding: 50px 30px;
+  background-color: #3282b8;
+  box-shadow: 0px 0px 5px 5px rgb(0, 0, 0);
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#sumatoria input, textarea {
+    font-family: 'Overpass', sans-serif;
+    font-size: 110%;
+    color: #1b262c;
+    display: block;
+    width: 100%;
+    height: 40px; 
+    margin-bottom: 10px;
+    padding: 5px 5px 5px 10px;  
+    box-sizing: border-box;
+    border: none;
+    border-radius: 3px;
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#lineaInferior {
+  position: down;
+  bottom: 0;
+  width: 100%;
+  height: 2px; /* Altura de la línea */
+  background-color: #ffffff; 
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#sumatoria input::placeholder {
+    font-family: 'Overpass', sans-serif;
+    color: #E4E4E4;
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#sumatoria button {
+    font-family: 'Overpass', sans-serif;
+    font-size: 110%;
+    color:#1b262c;
+    width: 100%;
+    height: 40px;
+    border: none;
+    -webkit-border-radius: 3px 3px 3px 3px;
+    -moz-border-radius: 3px 3px 3px 3px;
+    border-radius: 3px 3px 3px 3px;
+    background-color: #bbe1fa;
+    margin-top: 10px;
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+#sumatoria button:hover {
+    background-color: #0f4c75;
+    color:#bbe1fa;
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+button:hover {
+    background-color: #0d6ecf;
+  }
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+  #resultado {
+    width: 100%;
+    height: 300px; /* Ajusta la altura */
+    resize: vertical; /* Permite redimensionar verticalmente */
+    padding: 10px; /*  espacio interno */
+    font-size: 14px; /* Tamaño de la fuente */
+    font-family: Arial, sans-serif; /* Fuente del texto */
+    color: #060706; /* Color del texto */
+    border: 1px solid #ccc; /* Borde del textarea */
+    text-align: center; /* Centra el texto dentro del textarea */
+    line-height: 1.5; /* Ajusta espaciado entre líneas */
+
+}
+
+/*///////////////////////////////////////////////////////////////////////////*/
+
+
+
+
+
+
+
+  
+  
